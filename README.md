@@ -21,17 +21,65 @@
 <!-- ═══════════════ ABOUT ═══════════════ -->
 ## 👨‍💻 About Me
 
-I'm a **B.Tech CSE student** specializing in **Machine Learning, Deep Learning and LLM applications** (RAG, agentic workflows). I build end-to-end ML pipelines, deploy them as services with **FastAPI + Docker**, and follow solid engineering practice: Git, pytest, and CI/CD with GitHub Actions.
+<table>
+<tr>
+<td width="200" align="center" valign="middle">
+  <img src="https://avatars.githubusercontent.com/u/148751150?v=4&s=200" width="170" alt="Piyush Rawat" /><br/>
+  <b>Piyush Rawat</b><br/>
+  <sub>B.Tech CSE · LPU</sub>
+</td>
+<td valign="middle">
 
-```python
-class Piyush:
-    role        = "B.Tech CSE Student @ Lovely Professional University"
-    focus       = ["Machine Learning", "Deep Learning", "LLM Apps", "Agentic AI"]
-    builds      = ["RAG systems", "Multimodal AI tools", "Anomaly detection"]
-    ships_with  = ["FastAPI", "Docker", "GitHub Actions", "pytest"]
-    certified   = ["Oracle OCI Architect", "Oracle Agentic AI", "JNCIA-DevOps"]
-    open_to     = ["AI/ML internships", "Open-source collabs", "Research projects"]
-```
+### Hey there 👋
+
+I'm a **Computer Science student** who loves turning ML research ideas into **working, deployable software**. I build end-to-end ML pipelines and **LLM applications (RAG & agentic workflows)**, ship them as services with **FastAPI + Docker**, and keep them reliable with **Git, pytest and CI/CD**.
+
+<img src="https://img.shields.io/badge/Machine%20Learning-7c3aed?style=flat-square" />
+<img src="https://img.shields.io/badge/Deep%20Learning-6d28d9?style=flat-square" />
+<img src="https://img.shields.io/badge/LLM%20Apps-5b21b6?style=flat-square" />
+<img src="https://img.shields.io/badge/Agentic%20AI-4c1d95?style=flat-square" />
+<img src="https://img.shields.io/badge/DevOps-2e1065?style=flat-square" />
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="33%" align="center" valign="top">
+<h3>🎓</h3>
+<b>Education</b><br/>
+<sub>B.Tech CSE at Lovely Professional University<br/>CGPA <b>8.1</b> · 2023 – Present</sub>
+</td>
+<td width="33%" align="center" valign="top">
+<h3>🧠</h3>
+<b>Focus</b><br/>
+<sub>Machine Learning · Deep Learning<br/>NLP · LLMs · Agentic AI</sub>
+</td>
+<td width="33%" align="center" valign="top">
+<h3>🤖</h3>
+<b>Building</b><br/>
+<sub>RAG systems · Multimodal AI tools<br/>Real-time anomaly detection</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top">
+<h3>⚙️</h3>
+<b>Engineering</b><br/>
+<sub>FastAPI · Docker · pytest<br/>GitHub Actions CI/CD</sub>
+</td>
+<td width="33%" align="center" valign="top">
+<h3>☁️</h3>
+<b>Certified</b><br/>
+<sub>Oracle OCI Architect · Oracle Agentic AI<br/>Juniper JNCIA-DevOps</sub>
+</td>
+<td width="33%" align="center" valign="top">
+<h3>🌱</h3>
+<b>Open To</b><br/>
+<sub>AI/ML internships<br/>Open-source collabs · Research projects</sub>
+</td>
+</tr>
+</table>
 
 <br/>
 
@@ -40,36 +88,61 @@ class Piyush:
 
 <div align="center">
 
-**Languages & Databases**
+**🐍 Languages & Databases**
 
-<img src="https://skillicons.dev/icons?i=py,cpp,mysql,sqlite&theme=dark" alt="languages" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+<img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
 
-**ML / Deep Learning / Data Science**
+**🧠 Machine Learning & Deep Learning**
 
-<img src="https://skillicons.dev/icons?i=tensorflow,keras,sklearn,pandas,numpy&theme=dark" alt="ml" />
+<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" />
+<img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white" alt="Keras" />
+<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
+<img src="https://img.shields.io/badge/Transformers-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Transformers" />
+<img src="https://img.shields.io/badge/spaCy-09A3D5?style=for-the-badge&logo=spacy&logoColor=white" alt="spaCy" />
+<img src="https://img.shields.io/badge/NLTK-154F5B?style=for-the-badge" alt="NLTK" />
+<img src="https://img.shields.io/badge/EasyOCR-0A7BBB?style=for-the-badge" alt="EasyOCR" />
 
-<img src="https://img.shields.io/badge/Transformers-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="transformers" />
-<img src="https://img.shields.io/badge/spaCy-09A3D5?style=for-the-badge&logo=spacy&logoColor=white" alt="spacy" />
-<img src="https://img.shields.io/badge/NLTK-154F5B?style=for-the-badge" alt="nltk" />
-<img src="https://img.shields.io/badge/EasyOCR-0A7BBB?style=for-the-badge" alt="easyocr" />
-<img src="https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge" alt="matplotlib" />
+**📊 Data Science**
 
-**LLM / GenAI**
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+<img src="https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge" alt="Matplotlib" />
+<img src="https://img.shields.io/badge/EDA-7c3aed?style=for-the-badge" alt="EDA" />
+<img src="https://img.shields.io/badge/Anomaly%20Detection-7c3aed?style=for-the-badge" alt="Anomaly Detection" />
 
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="langchain" />
-<img src="https://img.shields.io/badge/Gemini%20API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="gemini" />
-<img src="https://img.shields.io/badge/RAG-7c3aed?style=for-the-badge" alt="rag" />
-<img src="https://img.shields.io/badge/Agentic%20AI-7c3aed?style=for-the-badge" alt="agentic" />
-<img src="https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge&logo=meta&logoColor=white" alt="faiss" />
-<img src="https://img.shields.io/badge/Sentence--Transformers-FF6F00?style=for-the-badge" alt="sbert" />
-<img src="https://img.shields.io/badge/Whisper-412991?style=for-the-badge&logo=openai&logoColor=white" alt="whisper" />
+**✨ LLM / GenAI**
 
-**Backend / DevOps / Cloud**
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
+<img src="https://img.shields.io/badge/Gemini%20API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini API" />
+<img src="https://img.shields.io/badge/RAG-7c3aed?style=for-the-badge" alt="RAG" />
+<img src="https://img.shields.io/badge/Agentic%20AI-7c3aed?style=for-the-badge" alt="Agentic AI" />
+<img src="https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge&logo=meta&logoColor=white" alt="FAISS" />
+<img src="https://img.shields.io/badge/Sentence--Transformers-FF6F00?style=for-the-badge" alt="Sentence-Transformers" />
+<img src="https://img.shields.io/badge/Whisper-412991?style=for-the-badge&logo=openai&logoColor=white" alt="Whisper" />
+<img src="https://img.shields.io/badge/Prompt%20Engineering-7c3aed?style=for-the-badge" alt="Prompt Engineering" />
 
-<img src="https://skillicons.dev/icons?i=fastapi,docker,git,github,githubactions,linux,vscode&theme=dark" alt="devops" />
+**🚀 Backend, DevOps & Cloud**
 
-<img src="https://img.shields.io/badge/Oracle%20Cloud-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="oci" />
+<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+<img src="https://img.shields.io/badge/REST%20APIs-7c3aed?style=for-the-badge" alt="REST APIs" />
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+<img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
 <img src="https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" alt="pytest" />
+<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+<img src="https://img.shields.io/badge/Oracle%20Cloud-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="Oracle Cloud" />
+
+**📚 Core CS**
+
+<img src="https://img.shields.io/badge/Data%20Structures%20%26%20Algorithms-7c3aed?style=for-the-badge" alt="DSA" />
+<img src="https://img.shields.io/badge/OOP-7c3aed?style=for-the-badge" alt="OOP" />
+<img src="https://img.shields.io/badge/Software%20Testing-7c3aed?style=for-the-badge" alt="Software Testing" />
+<img src="https://img.shields.io/badge/Cloud%20Computing-7c3aed?style=for-the-badge" alt="Cloud Computing" />
 
 </div>
 
@@ -101,43 +174,78 @@ Developed end-to-end ML pipelines for data analysis and automated insight genera
 ## 🚀 Featured Projects
 
 <table>
-<tr>
-<td width="50%" valign="top">
-
-### 🧠 Agentic RAG System
-<sub>Jan 2026 – Feb 2026</sub>
-
-An agentic RAG system with **autonomous query rewriting, retrieval and self-reflection loops** powered by the Gemini API. Semantic retrieval via **MiniLM + FAISS**, multi-format document ingestion and **SQLite-backed conversation memory**. Containerized with **Docker**, with a **GitHub Actions** CI pipeline running tests and linting on every push.
-
-`Python` `Gemini API` `FAISS` `MiniLM` `FastAPI` `Docker` `SQLite`
-
-🔗 [View repository](https://github.com/PiyushRw?tab=repositories)
-
-</td>
-<td width="50%" valign="top">
-
-### 🗂️ AI File Organizer
-<sub>Aug 2025 – Sep 2025</sub>
-
-A **multimodal** system (speech, OCR, text) that organizes files semantically using **Whisper, EasyOCR and MiniLM** embeddings. Includes a semantic search engine reaching **95% accuracy**, with real-time indexing and NLP topic modeling to auto-categorize diverse file types.
-
-`Python` `Whisper` `EasyOCR` `Sentence-Transformers` `spaCy`
-
-🔗 [View repository](https://github.com/PiyushRw/Smart_File_Manager)
-
-</td>
-</tr>
+<!-- ───────── Project 1 (featured, full width) ───────── -->
 <tr>
 <td colspan="2" valign="top">
 
-### 🛡️ AI-Driven Network Monitor with DDoS Detection
-<sub>Feb 2025 – Sep 2025</sub>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:302b63,100:7c3aed&height=70&section=header&text=Agentic%20RAG%20System&fontSize=26&fontColor=ffffff&fontAlignY=50" width="100%" alt="Agentic RAG System" />
 
-A real-time traffic monitoring dashboard (**psutil + pyqtgraph**) with an **ensemble anomaly-detection model** (Isolation Forest, SVM, LOF) that flags DDoS signatures live. A cross-platform **mitigation engine** automatically blocks malicious IPs through OS-level firewall APIs.
+<img src="https://img.shields.io/badge/Jan%202026%20–%20Feb%202026-7c3aed?style=flat-square&logo=googlecalendar&logoColor=white" alt="date" />
+<img src="https://img.shields.io/badge/Status-Completed-22c55e?style=flat-square" alt="status" />
 
-`Python` `Scikit-learn` `PyQt5` `psutil` `Isolation Forest` `SVM` `LOF`
+**An LLM assistant that rewrites its own queries, retrieves, reflects and retries until the answer is good.**
 
-🔗 [View repository](https://github.com/PiyushRw?tab=repositories)
+- 🔄 **Agentic loop:** autonomous query rewriting, retrieval and self-reflection using the Google Gemini API
+- 🔍 **Semantic retrieval:** MiniLM embeddings + FAISS vector search
+- 📄 **Multi-format ingestion** with **SQLite-backed conversation memory**
+- 🐳 **Production-minded:** containerized with Docker, GitHub Actions CI runs tests and linting on every push
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/Gemini%20API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" />
+<img src="https://img.shields.io/badge/FAISS-0467DF?style=flat-square&logo=meta&logoColor=white" />
+<img src="https://img.shields.io/badge/MiniLM-FF6F00?style=flat-square" />
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+<img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" />
+
+<a href="https://github.com/PiyushRw?tab=repositories"><img src="https://img.shields.io/badge/VIEW%20CODE-181717?style=for-the-badge&logo=github&logoColor=white" alt="View code" /></a>
+
+</td>
+</tr>
+
+<!-- ───────── Projects 2 & 3 ───────── -->
+<tr>
+<td width="50%" valign="top">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:302b63,100:7c3aed&height=70&section=header&text=AI%20File%20Organizer&fontSize=24&fontColor=ffffff&fontAlignY=50" width="100%" alt="AI File Organizer" />
+
+<img src="https://img.shields.io/badge/Aug%202025%20–%20Sep%202025-7c3aed?style=flat-square&logo=googlecalendar&logoColor=white" alt="date" />
+<img src="https://img.shields.io/github/stars/PiyushRw/Smart_File_Manager?style=flat-square&logo=github&color=7c3aed&labelColor=0f0c29" alt="stars" />
+
+**Organizes your files by meaning, not by name.**
+
+- 🎙️ **Multimodal:** speech (Whisper), OCR (EasyOCR) and text
+- 🔎 **Semantic search** with **95% accuracy**
+- ⚡ Real-time indexing and NLP topic modeling auto-categorize any file type
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/Whisper-412991?style=flat-square&logo=openai&logoColor=white" />
+<img src="https://img.shields.io/badge/EasyOCR-0A7BBB?style=flat-square" />
+<img src="https://img.shields.io/badge/Sentence--Transformers-FF6F00?style=flat-square" />
+<img src="https://img.shields.io/badge/spaCy-09A3D5?style=flat-square&logo=spacy&logoColor=white" />
+
+<a href="https://github.com/PiyushRw/Smart_File_Manager"><img src="https://img.shields.io/badge/VIEW%20CODE-181717?style=for-the-badge&logo=github&logoColor=white" alt="View code" /></a>
+
+</td>
+<td width="50%" valign="top">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:302b63,100:7c3aed&height=70&section=header&text=DDoS%20Network%20Monitor&fontSize=24&fontColor=ffffff&fontAlignY=50" width="100%" alt="DDoS Network Monitor" />
+
+<img src="https://img.shields.io/badge/Feb%202025%20–%20Sep%202025-7c3aed?style=flat-square&logo=googlecalendar&logoColor=white" alt="date" />
+
+**Spots a DDoS attack live, then blocks it automatically.**
+
+- 📡 Real-time dashboard with **psutil + pyqtgraph**
+- 🧪 **Ensemble anomaly detection:** Isolation Forest, SVM and LOF
+- 🔥 Cross-platform **mitigation engine** that blocks malicious IPs via OS-level firewall APIs
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
+<img src="https://img.shields.io/badge/PyQt5-41CD52?style=flat-square&logo=qt&logoColor=white" />
+<img src="https://img.shields.io/badge/psutil-7c3aed?style=flat-square" />
+
+<a href="https://github.com/PiyushRw?tab=repositories"><img src="https://img.shields.io/badge/VIEW%20CODE-181717?style=for-the-badge&logo=github&logoColor=white" alt="View code" /></a>
 
 </td>
 </tr>
@@ -145,16 +253,32 @@ A real-time traffic monitoring dashboard (**psutil + pyqtgraph**) with an **ense
 
 ### 📦 More Projects
 
-<div align="center">
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<a href="https://github.com/PiyushRw/PII-Redaction-Tool">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=PiyushRw&repo=PII-Redaction-Tool&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=a78bfa&icon_color=a78bfa&text_color=e0e0ff" alt="PII Redaction Tool" />
-</a>
-<a href="https://github.com/PiyushRw/Fitlife">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=PiyushRw&repo=Fitlife&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=a78bfa&icon_color=a78bfa&text_color=e0e0ff" alt="Fitlife" />
-</a>
+### 🔒 PII Redaction Tool
+Python tool for detecting and redacting personally identifiable information.
 
-</div>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+<img src="https://img.shields.io/github/stars/PiyushRw/PII-Redaction-Tool?style=flat-square&logo=github&color=7c3aed&labelColor=0f0c29" />
+
+<a href="https://github.com/PiyushRw/PII-Redaction-Tool"><img src="https://img.shields.io/badge/VIEW%20CODE-181717?style=for-the-badge&logo=github&logoColor=white" alt="View code" /></a>
+
+</td>
+<td width="50%" valign="top">
+
+### 💪 Fitlife
+A website for workouts and diet planning.
+
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+<img src="https://img.shields.io/github/stars/PiyushRw/Fitlife?style=flat-square&logo=github&color=7c3aed&labelColor=0f0c29" />
+
+<a href="https://github.com/PiyushRw/Fitlife"><img src="https://img.shields.io/badge/VIEW%20CODE-181717?style=for-the-badge&logo=github&logoColor=white" alt="View code" /></a>
+
+</td>
+</tr>
+</table>
 
 <br/>
 
@@ -182,20 +306,11 @@ A real-time traffic monitoring dashboard (**psutil + pyqtgraph**) with an **ense
 <br/>
 
 <!-- ═══════════════ STATS ═══════════════ -->
-## 📊 GitHub Stats
+## 📊 GitHub Snapshot
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=PiyushRw&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=a78bfa&icon_color=a78bfa&text_color=e0e0ff&count_private=true" alt="stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PiyushRw&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=a78bfa&text_color=e0e0ff" alt="top languages" />
-
-<br/>
-
 <img src="https://streak-stats.demolab.com/?user=PiyushRw&theme=tokyonight&hide_border=true&background=0f0c29&ring=a78bfa&fire=f97316&currStreakLabel=a78bfa" alt="streak" />
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=PiyushRw&bg_color=0f0c29&color=a78bfa&line=7c3aed&point=ffffff&area=true&area_color=7c3aed&hide_border=true" alt="activity graph" width="100%" />
 
 </div>
 
