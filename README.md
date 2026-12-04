@@ -10,7 +10,7 @@
 <br/><br/>
 
 <img src="https://komarev.com/ghpvc/?username=PiyushRw&label=Profile%20Views&color=7c3aed&style=for-the-badge" alt="views" />
-<img src="https://img.shields.io/github/followers/PiyushRw?style=for-the-badge&logo=github&color=302b63&labelColor=0f0c29" alt="followers" />
+<img src="https://img.shields.io/badge/Open%20to-AI%2FML%20Internships-22c55e?style=for-the-badge&labelColor=0f0c29" alt="open to internships" />
 <img src="https://img.shields.io/badge/CGPA-8.1-7c3aed?style=for-the-badge&labelColor=0f0c29" alt="cgpa" />
 <img src="https://img.shields.io/badge/Certifications-6-7c3aed?style=for-the-badge&labelColor=0f0c29" alt="certs" />
 
@@ -123,7 +123,7 @@ A **multimodal** system (speech, OCR, text) that organizes files semantically us
 
 `Python` `Whisper` `EasyOCR` `Sentence-Transformers` `spaCy`
 
-🔗 [View repository](https://github.com/PiyushRw?tab=repositories)
+🔗 [View repository](https://github.com/PiyushRw/Smart_File_Manager)
 
 </td>
 </tr>
@@ -143,7 +143,18 @@ A real-time traffic monitoring dashboard (**psutil + pyqtgraph**) with an **ense
 </tr>
 </table>
 
-> 💡 **Tip:** replace each *View repository* link with the direct URL of that project's repo.
+### 📦 More Projects
+
+<div align="center">
+
+<a href="https://github.com/PiyushRw/PII-Redaction-Tool">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=PiyushRw&repo=PII-Redaction-Tool&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=a78bfa&icon_color=a78bfa&text_color=e0e0ff" alt="PII Redaction Tool" />
+</a>
+<a href="https://github.com/PiyushRw/Fitlife">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=PiyushRw&repo=Fitlife&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=a78bfa&icon_color=a78bfa&text_color=e0e0ff" alt="Fitlife" />
+</a>
+
+</div>
 
 <br/>
 
@@ -180,7 +191,7 @@ A real-time traffic monitoring dashboard (**psutil + pyqtgraph**) with an **ense
 
 <br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=PiyushRw&theme=tokyonight&hide_border=true&background=0f0c29&ring=a78bfa&fire=f97316&currStreakLabel=a78bfa" alt="streak" />
+<img src="https://streak-stats.demolab.com/?user=PiyushRw&theme=tokyonight&hide_border=true&background=0f0c29&ring=a78bfa&fire=f97316&currStreakLabel=a78bfa" alt="streak" />
 
 <br/><br/>
 
